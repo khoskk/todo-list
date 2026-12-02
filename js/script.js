@@ -1,16 +1,3 @@
-function showPage() {
-  document.body.style.visibility = '';
-}
-
-const styleLink = document.createElement('link');
-styleLink.rel = 'stylesheet';
-styleLink.href = 'css/style.css';
-
-document.body.style.visibility = 'hidden';
-styleLink.addEventListener('load', showPage);
-styleLink.addEventListener('error', showPage);
-document.head.append(styleLink);
-
 function createEl(tag, className, text) {
   const el = document.createElement(tag);
   el.className = className;
